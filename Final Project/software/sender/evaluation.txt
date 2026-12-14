@@ -1,0 +1,36 @@
+Spellcaster gesture recognition on the archived gesture_data.csv
+Python 3.13, scikit-learn 1.9.1, python train_gestures.py
+Each fold held out whole recordings. The split did not group trials by player.
+
+Gesture trials per class:
+alohomora    204
+idle          16
+left         134
+lumos        123
+nox           98
+right         78
+
+5-fold trial-level cross-validated accuracy: 99.2% (648/653 trials)
+
+Confusion matrix (rows=actual, columns=predicted):
+           alohomora  idle  left  lumos  nox  right
+alohomora        204     0     0      0    0      0
+idle               0    16     0      0    0      0
+left               0     0   133      0    0      1
+lumos              1     0     0    121    0      1
+nox                1     0     0      0   97      0
+right              0     0     0      1    0     77
+
+Classification report:
+              precision    recall  f1-score   support
+
+   alohomora       0.99      1.00      1.00       204
+        idle       1.00      1.00      1.00        16
+        left       1.00      0.99      1.00       134
+       lumos       0.99      0.98      0.99       123
+         nox       1.00      0.99      0.99        98
+       right       0.97      0.99      0.98        78
+
+    accuracy                           0.99       653
+   macro avg       0.99      0.99      0.99       653
+weighted avg       0.99      0.99      0.99       653

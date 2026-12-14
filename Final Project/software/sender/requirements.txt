@@ -1,0 +1,10 @@
+# Wand Raspberry Pi: IMU, ML training/inference, Mini PiTFT Arcade
+# Install in sender/.venv with Python 3.11 or newer.
+adafruit-blinka
+adafruit-circuitpython-lsm6ds
+adafruit-circuitpython-rgb-display
+Pillow
+numpy
+pandas
+scikit-learn==1.9.1
+joblib
